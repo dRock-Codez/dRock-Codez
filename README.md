@@ -16,7 +16,7 @@ Google sign-in, notifications, referral links, and an AI command bar that turns 
 **ClearZone** · Next.js, Gemini API, Firestore<br>
 A prototype that turns photos of handwritten lab slips into data that a person checks before it's saved. I led the tech for a team of three, and we pitched it at Babcock's AMR Innovation Summit.
 
-**BeamIt** · C#, .NET 10, React Native<br>
+**[BeamIt](https://github.com/dRock-Codez/BeamIt)** · C#, .NET 10, React Native<br>
 Scan a QR code and send files from your phone to your laptop over Wi-Fi, no internet needed.
 
 **[ChurnGuard](https://github.com/dRock-Codez/churn-guard)** · Python, XGBoost<br>
