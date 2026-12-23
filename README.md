@@ -1,56 +1,41 @@
-# 👨‍💻 Uzoma (dRock-Codez) 🇳🇬
-### Software Engineering Student | Full-Stack Developer | Data & Infrastructure Explorer
+# Hi, I'm Uzoma 👋
 
-I am a 300-level Software Engineering student at **Babcock University**. I build "Full-Cycle" solutions, bridging the gap between high-performance software, cloud infrastructure, and data-driven insights. From mobile UIs to Big Data pipelines, I focus on building systems that are secure, scalable, and intelligent.
+I'm a final-year Software Engineering student at Babcock University, Nigeria. I build web and mobile apps, mostly in TypeScript and C#. Right now I'm a developer at OnyxFi, a fintech.
 
----
+## What I've built
 
-## 🚀 About Me
-- 🎓 **Education:** Pursuing B.Sc. in Software Engineering @ Babcock University.
-- 🏢 **Focus:** Full-Stack Development, DevOps, and **Big Data Engineering**.
-- 🌱 **Current Learning:** Advanced Cloud Security and Kubernetes orchestration.
-- ⚡ **Fun Fact:** I push code while the rest of the world is sleeping.
+**Preces Radio** · React Native, Next.js, Supabase<br>
+A Catholic radio station's app, live on [Google Play](https://play.google.com/store/apps/details?id=com.m32fa853597c2.app) and the [App Store](https://apps.apple.com/app/id6502529900), plus the dashboard the station runs it from. The old stream kept cutting out on MTN, Nigeria's biggest network. I traced that to blocked IP addresses, and we moved the station to a new host.
 
----
+**Event management system for Nigeria LNG** · C#, .NET 10, Azure<br>
+Built during my internship, with senior developers there guiding me. It checked in more than 350 guests at the company's Grand Award Night.
 
-## 🛠️ Technical Toolbox
+**OnyxFi** · React, Node.js, PostgreSQL<br>
+Google sign-in, notifications, referral links, and an AI command bar that turns a typed message into a transfer you confirm.
 
-### 💻 Programming & Frameworks
-| Category | Tools |
-| :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) |
-| **Web & Mobile** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **Infra & Cloud** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat&logo=oracle&logoColor=white) |
-| **Data & Office** | ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![MS Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white) ![MS Access](https://img.shields.io/badge/Microsoft_Access-A4373A?style=flat&logo=microsoft-access&logoColor=white) |
+**ClearZone** · Next.js, Gemini API, Firestore<br>
+A prototype that turns photos of handwritten lab slips into data that a person checks before it's saved. I led the tech for a team of three, and we pitched it at Babcock's AMR Innovation Summit.
 
----
+**BeamIt** · C#, .NET 10, React Native<br>
+Scan a QR code and send files from your phone to your laptop over Wi-Fi, no internet needed.
 
-## 🧠 Specialized Engineering Knowledge
-- **Big Data Engineering:** Experience with large-scale data processing architectures and ETL workflows.
-- **Data Visualization:** Crafting actionable insights using **Tableau Desktop**.
-- **Artificial Intelligence:** Coursework in AI logic, search algorithms, and intelligent agents.
-- **Architecture:** Proficient in **OOSE**, **Unified Process (UP)**, and **Object-Oriented Programming (OOP)**.
+**[ChurnGuard](https://github.com/dRock-Codez/churn-guard)** · Python, XGBoost<br>
+A dashboard that predicts which customers are likely to leave.
 
----
+The client and company code isn't public, but I'm happy to talk you through any of it.
 
-## 🏅 Certifications
-- **Oracle Cloud Infrastructure (OCI) Foundations Associate**
-- **Introduction to Cybersecurity** – Cisco Networking Academy
-- **Zoho Creator Training Course** – Certified Creator
+**In progress:** my group's final-year project, a habit tracker that uses machine learning to adapt to each person.
 
----
+## Tools I use
 
-## 📊 My GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=dRock-Codez&show_icons=true&theme=tokyonight&hide_border=true" alt="Uzoma's GitHub Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dRock-Codez&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+![Tool icons](https://skillicons.dev/icons?i=ts,cs,py,react,nextjs,tailwind,nodejs,dotnet,postgres,supabase,firebase,azure,docker,jest)
 
----
+TypeScript, C#, Python, React, React Native, Next.js, Tailwind CSS, Node.js, .NET, PostgreSQL, Supabase, Firebase, Azure, Docker, Jest
 
-## 📫 Let's Connect
-- **LinkedIn:** [Uzoma Abaribe](https://www.linkedin.com/in/uzoma-abaribe)
-- **Email:** uzomaabaribe@gmail.com
+## Certifications
 
-*"Consistency is the difference between a project and a career."*
+Oracle Cloud Infrastructure Foundations Associate · Introduction to Cybersecurity (Cisco) · Zoho Creator
+
+## Say hello
+
+[LinkedIn](https://www.linkedin.com/in/uzoma-abaribe) · [uzomaabaribe@gmail.com](mailto:uzomaabaribe@gmail.com)
